@@ -1,5 +1,5 @@
 body{
-    background-color:antiquewhite;
+    background-color:rgb(179, 168, 154);
     font-family: Arial, Helvetica, Sans-serif;
     display: flex;
     justify-content: center;
@@ -7,18 +7,17 @@ body{
     height: 100vh;
 }
 .container{
-    background-color:bisque;
+    background-color:rgb(199, 194, 188);
     padding: 30px;
     border-radius: 10px;
     text-align: center;
     box-shadow: 0 4px 3px rgba(0,0,0,0.5)
 }
 .input-box{
-    margin-bottom:15px;
 }
 input[type="text"]{
     width: calc(100%-22px);
-    border: 1px solid #555;
+    border: 1px solid #120000;
     border-radius: 5px;
     padding: 10px;
 }
@@ -30,17 +29,17 @@ input[type="text"]{
 button{
     padding: 10px 10px;
     border: none;
-    background-color:#6d6354;
-    color:aliceblue;
+    background-color:#433115;
+    color:rgb(241, 245, 248);
     border-radius: 5px;
     font-size: 16px;
 }
 button:hover{
     color:black;
-    background-color: #E1D3C0;
+    background-color: #fffffe;
 }
 label{
     display: block;
     margin-bottom: 5px;
-    color:#968484;
+    color:#0a0101;
 }
